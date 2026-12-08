@@ -16,7 +16,7 @@ What a week of real sessions showed, with the numbers: [I built a tool to catch 
 
 ## For a team
 
-If you lead a team on coding agents and want the same numbers for your developers, see [docs/AUDIT.md](docs/AUDIT.md). One command, runs on each laptop, sends nothing anywhere.
+If you lead a team on coding agents and want the same numbers for your developers, see [docs/AUDIT.md](docs/AUDIT.md). One command, runs on each laptop, sends nothing anywhere. Where Claude Code and Codex keep the session logs it reads, and how to open them yourself: [how to see Codex logs and Claude Code logs locally](https://serbyn.io/blog/audit-claude-code-codex-session-logs-locally).
 
 ## Install
 
