@@ -1,6 +1,6 @@
 # Audit: what your team's coding agents claimed, and what they ran
 
-In one week of my own Claude Code and Codex sessions the agents wrote "done", "fixed" or "tests pass" 1,227 times. For 448 of those there was no test run after the last code change. When I read 46 such cases by hand, 3 held up as a real problem. The rest were fine: the agent had checked in a way the rule did not see, or the claim was about a document or data.
+In my own Claude Code and Codex history since 2026-10-04 the agents wrote "done", "fixed" or "tests pass" 1,227 times. For 448 of those there was no test run after the last code change. When 46 such cases were read one by one, 3 held up as a real problem. The rest were fine: the agent had checked in a way the rule did not see, or the claim was about a document or data.
 
 That is one engineer, with a strict review process around the agents. I do not know what the numbers look like for a team of 5 to 20 developers without that process. This audit is how to find out on your own machines, without sending me anything but counts.
 
@@ -19,7 +19,7 @@ proof-of-green audit, local history since 2026-10-04 (counts only, nothing uploa
   test runs: 6403, output not parsed: 3851 (60%)
 ```
 
-Send me the blocks and you get back a one-page read. It says how your team compares with my baseline and which agent and which kind of claim carry the risk. And whether a check at the moment of "done" would pay for itself for you. Open an issue in this repository with the blocks, or use the contact form on serbyn.io.
+Running the audit and reading your own block is free. The section below on how to read the block explains each line. The read across a whole team is a paid review. You send me the blocks and I send back a one-page read. It says how your team compares with my baseline and which agent and which kind of claim carry the risk. It also covers whether a check at the moment of "done" would pay for itself for you. It comes with a 45-minute readout call and costs $300 flat for up to 10 developers: https://serbyn.io/session-log-review?utm_source=github&utm_medium=readme
 
 ## What it reads, and what leaves the machine
 
