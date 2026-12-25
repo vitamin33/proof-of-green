@@ -168,7 +168,7 @@ def test_manifest_default_is_observe():
 
 
 def test_npm_test_with_node_test_tap_output_reaches_tier_a(session):
-    # Same shape as the Vitelle runs on 2026-10-05: npm test piped through grep for the TAP summary.
+    # Same shape as real runs on 2026-10-05: npm test piped through grep for the TAP summary.
     session.prompt()
     session.edit()
     session.bash('cd functions && npm test 2>&1 | grep -E "^# (tests|pass|fail)|^not ok"',
